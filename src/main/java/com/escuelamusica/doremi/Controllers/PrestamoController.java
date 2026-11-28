@@ -6,6 +6,9 @@ import org.springframework.web.bind.annotation.*;
 import com.escuelamusica.doremi.Entities.Prestamo;
 import com.escuelamusica.doremi.Services.PrestamoService;
 
+import io.swagger.v3.oas.annotations.security.SecurityRequirement;
+
+@SecurityRequirement(name = "bearerAuth")
 @RestController 
 @RequestMapping("/api/prestamos")
 public class PrestamoController {

@@ -8,6 +8,9 @@ import org.springframework.web.bind.annotation.*;
 import com.escuelamusica.doremi.Entities.Pago;
 import com.escuelamusica.doremi.Services.PagoService;
 
+import io.swagger.v3.oas.annotations.security.SecurityRequirement;
+
+@SecurityRequirement(name = "bearerAuth")
 @RestController 
 @RequestMapping("/api/pagos")
 public class PagoController {

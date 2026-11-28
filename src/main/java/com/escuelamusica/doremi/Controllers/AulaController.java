@@ -2,10 +2,12 @@ package com.escuelamusica.doremi.Controllers;
 
 import com.escuelamusica.doremi.Entities.Aula;
 import com.escuelamusica.doremi.Services.AulaService;
+import io.swagger.v3.oas.annotations.security.SecurityRequirement;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.web.bind.annotation.*;
 import java.util.List;
 
+@SecurityRequirement(name = "bearerAuth")
 @RestController
 @RequestMapping("/api/aulas")
 public class AulaController {

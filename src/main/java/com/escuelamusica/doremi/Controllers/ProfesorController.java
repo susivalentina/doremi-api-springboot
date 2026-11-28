@@ -6,6 +6,9 @@ import org.springframework.web.bind.annotation.*;
 import com.escuelamusica.doremi.Entities.Profesor;
 import com.escuelamusica.doremi.Services.ProfesorService;
 
+import io.swagger.v3.oas.annotations.security.SecurityRequirement;
+
+@SecurityRequirement(name = "bearerAuth")
 @RestController 
 @RequestMapping("/api/profesores")
 public class ProfesorController {

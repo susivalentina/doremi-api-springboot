@@ -6,6 +6,9 @@ import org.springframework.web.bind.annotation.*;
 import com.escuelamusica.doremi.Entities.Instrumento;
 import com.escuelamusica.doremi.Services.InstrumentoService;
 
+import io.swagger.v3.oas.annotations.security.SecurityRequirement;
+
+@SecurityRequirement(name = "bearerAuth")
 @RestController
 @RequestMapping("/api/instrumentos")
 public class InstrumentoController {
